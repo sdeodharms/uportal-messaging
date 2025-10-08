@@ -31,24 +31,6 @@
   <include resource="org/springframework/boot/logging/logback/base.xml"/>
   <contextName>uportal-messaging</contextName>
 
-  <!--
-   | Specify a local property that sets up the logging directory
-   +-->
-  <property scope="local" name="LOG_DIR" value="./logs/${CONTEXT_NAME}"/>
-
-  <appender name="LOG" class="ch.qos.logback.core.rolling.RollingFileAppender">
-    <!--See http://logback.qos.ch/manual/appenders.html#RollingFileAppender-->
-    <!--and http://logback.qos.ch/manual/appenders.html#TimeBasedRollingPolicy-->
-    <!--for further documentation-->
-    <File>${LOG_DIR}/${CONTEXT_NAME}.log</File>
-    <encoder>
-      <pattern>[%d{ISO8601}] %level [%thread] %logger - %msg%n</pattern>
-    </encoder>
-    <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
-      <fileNamePattern>${LOG_DIR}/${CONTEXT_NAME}.log.%d{yyyy-MM-dd}</fileNamePattern>
-    </rollingPolicy>
-  </appender>
-
   <root level="WARN">
     <appender-ref ref="CONSOLE"/>
   </root>
