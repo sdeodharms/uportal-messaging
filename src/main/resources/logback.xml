@@ -50,10 +50,10 @@
   </appender>
 
   <root level="WARN">
-    <appender-ref ref="LOG"/>
+    <appender-ref ref="CONSOLE"/>
   </root>
   <logger name="edu.wisc" additivity="false" level="WARN">
-    <appender-ref ref="LOG"/>
+    <appender-ref ref="CONSOLE"/>
   </logger>
 
 </configuration>

@@ -1,0 +1,55 @@
+# .dockerignore file for uportal-messaging
+# Exclude files that shouldn't be copied to Docker build context
+
+# Build outputs
+target/
+*.war
+*.jar
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Documentation (not needed in container)
+*.md
+docs/
+
+# CI/CD
+.github/
+.travis.yml
+
+# Docker files themselves
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Test reports
+BUILD_REPORT.md
+TESTING_CHECKLIST.md
+UPGRADE_SUMMARY.md
+MIGRATION_PLAN.md
+QUICK_REFERENCE.md
